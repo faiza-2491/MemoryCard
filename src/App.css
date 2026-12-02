@@ -56,13 +56,11 @@
 
 .mem-card-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 1rem;
-    /*
     grid-template-rows: repeat(2, 1fr);
     grid-auto-flow: column;
     grid-auto-columns: 1fr;
-    */
+    
 }
 
 .memory-card {
@@ -78,6 +76,7 @@
     color:azure;
     box-shadow: none;
     transition: box-shadow 0.1s ease;
+    cursor: pointer;
 }
 
 .memory-card:hover {
@@ -85,7 +84,7 @@
 }
 
 img {
-    height: 250px;
+    height: 100%;
     /*prevents images from being squished*/
     width: 100%;
     object-fit: cover;
